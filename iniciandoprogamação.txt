@@ -1,0 +1,12 @@
+Aparecido@DESKTOP-2UMFFJ9 MINGW64 ~/estudo-finanças/teologia-avançada (master)
+$ mkdir iniciando-progamação
+
+Aparecido@DESKTOP-2UMFFJ9 MINGW64 ~/estudo-finanças/teologia-avançada (master)
+$ cd iniciando-progamação
+
+Aparecido@DESKTOP-2UMFFJ9 MINGW64 ~/estudo-finanças/teologia-avançada/iniciando-progamação (master)
+$ git init
+Initialized empty Git repository in C:/Users/Aparecido/estudo-finanças/teologia-avançada/iniciando-progamação/.git/
+
+Aparecido@DESKTOP-2UMFFJ9 MINGW64 ~/estudo-finanças/teologia-avançada/iniciando-progamação (master)
+$ notepad iniciandoprogamação.txt
